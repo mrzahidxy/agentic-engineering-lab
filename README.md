@@ -12,10 +12,10 @@ For a shared example, keep the evidence together and use a separate checkpoint f
 
 ## How to work
 
-1. Choose the active task in Plane. For practice tied to a real feature, use that feature's repository.
+1. Choose the active task for the relevant track in [Plane](https://app.plane.so/zahid-101/projects/0daf2c63-dd99-42f6-95b2-2a3540c7cb3e/). For practice tied to a real feature, use that feature's repository.
 2. State the expected behavior and how you will check it. Run a test, inspect the code, or capture a reproducible observation.
-3. Link the commit or test evidence from Plane. Use the Engineering Learning Hub for the roadmap and assessed competencies, chat for deep dives, and Confluence for durable notes.
+3. Link the commit or test evidence from Plane. Use the [Engineering Learning Hub](https://chatgpt.com/space/page_6b0e5cc1cad88191ae0eb4abf0cdc10e) for the roadmap and assessed competencies, chat for deep dives, and [Engineering Learning Notes](https://zayedsagor.atlassian.net/wiki/spaces/~712020a64643a14b1a4aa9939a4d2b255f3904/pages/4063234/Engineering+Learning+Notes) for durable notes.
 
 Start with focused exercises. Add agents, harnesses, frameworks, and runtime dependencies when the exercise needs them. Use public-safe examples in this repository. Keep private work material and credentials out of commits.
 
-See [AGENTS.md](AGENTS.md) for contribution guidance.
+See [AGENTS.md](AGENTS.md) for contribution guidance and the [learning task template](templates/learning-task.md) for standalone practice.
