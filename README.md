@@ -1,4 +1,4 @@
-# Agentic Engineering Lab
+# Engineering Learning Lab
 
 This repository is a practice workspace for Agentic Engineering and for small, self-contained exercises that support both learning tracks. Software Engineering and Agentic Engineering progress independently. Keep project-specific software practice in the repository where the feature, test, or measurement belongs.
 
