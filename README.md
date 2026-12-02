@@ -1,6 +1,6 @@
 # Engineering Learning Lab
 
-This repository is a practice workspace for Agentic Engineering and for small, self-contained exercises that support both learning tracks. Software Engineering and Agentic Engineering progress independently. Keep project-specific software practice in the repository where the feature, test, or measurement belongs.
+This repository is a practice workspace for Agentic Engineering and for small, self-contained exercises that support both learning tracks. Software Engineering and Agentic Engineering progress independently. The current focus is strong software foundations and practical agentic specialization, culminating in an independently verified workflow for a real engineering problem. The [Master Roadmap](https://chatgpt.com/space/page_9b59e7de7ab0819191d2b2ba987717b9) defines the curriculum. Keep project-specific software practice in the repository where the feature, test, or measurement belongs.
 
 ## What to keep here
 
